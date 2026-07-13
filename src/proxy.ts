@@ -1,7 +1,7 @@
 import type { NextRequest } from "next/server";
 import { intlMiddleware } from "@/lib/middleware/intl";
 import { updateSession } from "@/lib/supabase/proxy";
-import i18nConfig from "./src/i18n-config";
+import i18nConfig from "./i18n-config";
 
 function getPathLocale(pathname: string) {
   const match = pathname.match(
