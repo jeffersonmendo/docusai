@@ -1,7 +1,6 @@
-import React from "react";
+import { redirect } from "next/navigation";
+import i18nConfig from "@/i18n-config";
 
-function page() {
-  return <div>page</div>;
+export default function Page() {
+  redirect(i18nConfig.defaultLocale);
 }
-
-export default page;
